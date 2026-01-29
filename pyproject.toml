@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ping-ip-tool"
+version = "0.1.0"
+description = "Ping an IP address and store the output"
+authors = [{ name = "Your Name" }]
+readme = "README.md"
+requires-python = ">=3.8"
